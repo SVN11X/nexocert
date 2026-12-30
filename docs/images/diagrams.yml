@@ -1,0 +1,23 @@
+# The content of each image. The style and the icons live in SVN11X/standards. Never edit an SVG by hand.
+# From a clone of standards: python scripts/diagrams.py build --folder ../nexocert/docs/images
+
+diagrams:
+  capture-home:
+    format: capture
+    file: home
+    date: 2026-12-30
+    title: {es: "¿Qué ves al entrar?", en: "What do you see when you open it?"}
+    alt:
+      es: "La página de NexoCert con su menú de estudio y la ruta del examen AI-103."
+      en: "The NexoCert page with its study menu and the path of the AI-103 exam."
+
+  how-it-works:
+    format: steps
+    title: {es: "¿Dónde queda tu avance?", en: "Where is your progress kept?"}
+    alt:
+      es: "El contenido viene con la página, tú estudias en ella y tu avance se guarda en tu navegador."
+      en: "The content comes with the page, you study in it and your progress is kept in your browser."
+    cards:
+      - {role: neutral, icon: document, es: ["Contenido", "viene en la web"], en: ["Content", "comes with the web"]}
+      - {role: person, icon: person, es: ["Estudias", "lees y respondes"], en: ["You study", "read and answer"]}
+      - {role: ok, icon: database, es: ["Tu avance", "en tu navegador"], en: ["Progress", "in your browser"]}
